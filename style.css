@@ -1,0 +1,132 @@
+html { scroll-behavior: smooth; }
+
+body {
+  padding-top: 70px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  box-shadow: 0 2px 15px rgba(0,0,0,0.15);
+}
+
+.navbar-brand { color: #3498db !important; font-size: 1.5rem; }
+.nav-link { color: rgba(255,255,255,0.9) !important; transition: 0.3s; margin: 0 5px; }
+.nav-link:hover { color: #3498db !important; transform: translateY(-2px); }
+
+.logo {
+  width: 50px; height: 50px; border-radius: 50%;
+  margin-right: 15px; border: 2px solid #3498db;
+  padding: 3px; background: white;
+}
+
+.logo-large {
+  width: 180px; border-radius: 50%;
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.15));
+}
+
+/* SECTIONS */
+.section { padding: 70px 0; background: #fff; }
+.dark { background: linear-gradient(135deg, #2c3e50, #34495e); }
+
+/* HOME */
+
+.home-section {
+  padding-bottom: 90px;
+  min-height: 100vh;
+  background: url('pict_campus.jpg') center/cover;
+  display: flex; align-items: center;
+  position: relative;
+}
+
+.home-section::before {
+  content: ''; position: absolute; inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+
+.home-section .container { position: relative; z-index: 1; }
+.home-section h1, .home-section .lead { color: #fff; }
+.home-section h1 { font-size: 2.8rem; font-weight: 700; margin-bottom: 20px; }
+.lead { font-size: 1.15rem; line-height: 1.7; max-width: 800px; margin: 0 auto; }
+
+h2 {
+  font-size: 2.5rem; font-weight: 700;
+  margin-bottom: 20px; position: relative;
+}
+
+h2::after {
+  content: ''; position: absolute;
+  bottom: -10px; left: 50%; transform: translateX(-50%);
+  width: 80px; height: 4px;
+  background: #3498db; border-radius: 2px;
+}
+
+.dark h2::after { background: #1abc9c; }
+
+/* CARDS */
+.card {
+  padding: 35px 25px; border-radius: 15px;
+  background: white; box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: 0.3s; height: 100%; text-align: center;
+}
+
+.card:hover { transform: translateY(-8px); box-shadow: 0 12px 35px rgba(0,0,0,0.15); }
+
+.home-section .card {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  color: white; box-shadow: 0 10px 30px rgba(52,152,219,0.3);
+}
+
+.card h1 { color: #3498db; font-size: 2.8rem; margin-bottom: 8px; }
+.card h3 { font-size: 1.4rem; margin-bottom: 15px; color: #2c3e50; }
+.card p { color: #666; margin: 0; }
+.card strong { display: block; font-size: 2.8rem; color: #f39c12; margin: 10px 0; }
+
+.home-section .card h3,
+.home-section .card p { color: #fff; }
+
+#stats .card { border: 2px solid #1abc9c; }
+
+/* ICONS & AVATARS */
+.icon {
+  width: 80px; height: 80px; margin: 0 auto 20px;
+  border-radius: 50%; background: linear-gradient(135deg, #3498db, #2980b9);
+  color: white; font-size: 32px;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 5px 15px rgba(52,152,219,0.4);
+}
+
+.topper { border: 3px solid #1abc9c; }
+.avatar {
+  width: 90px; height: 90px; margin: 0 auto 20px;
+  border-radius: 50%; background: linear-gradient(135deg, #16a085, #1abc9c);
+  color: white; font-size: 36px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 8px 20px rgba(26,188,156,0.4); border: 4px solid #fff;
+}
+
+.badge {
+  background: linear-gradient(135deg, #f39c12, #e67e22);
+  color: white; padding: 8px 20px; border-radius: 20px;
+  font-weight: 600; font-size: 0.95rem; display: inline-block;
+}
+
+/* FOOTER */
+footer {
+  background: linear-gradient(135deg, #2c3e50, #1a252f);
+  color: white; text-align: center; padding: 30px 20px;
+  box-shadow: 0 -2px 15px rgba(0,0,0,0.1);
+}
+
+footer p { margin: 5px 0; }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .home-section h1 { font-size: 2rem; }
+  h2 { font-size: 2rem; }
+  .logo-large { width: 140px; }
+  .card h1 { font-size: 2.2rem; }
+}
